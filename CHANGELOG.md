@@ -1,8 +1,23 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `phil/access-links` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
+
+## 0.2.2-alpha - 2026-12-16
+
+### Changed
+
+- Requires `phil/url` 0.2, the minor version published on 2026-12-15, and no earlier one.
+
+### Security
+
+- A link no longer opens up to a second before its `validFrom`: the DBAL store keeps whole seconds and cut the
+  fraction off, so that a start at `10:00:00.5` opened at `10:00:00`. `invite()` now rounds a fractional `validFrom` up
+  to its next second, and starts the default one at the second of now; `DbalInvitationStore` rounds the start of any
+  invitation it is handed up as well. The closure and the expiry, rounded down, can only end early.
 
 ## 0.2.1-alpha - 2026-12-01
 
