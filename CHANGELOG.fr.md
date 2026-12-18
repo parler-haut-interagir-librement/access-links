@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=50c6a841da52f9e4d0b6ab6b6566c65e3fde1c28ca9194f15ce654c1f0697543 -->
+<!-- phil-dev source-sha256=35fd56de8baf54fa41f04ac1c9bc15dd37c91a6cdb70e10286da60cba9412434 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,12 @@
 Tous les changements notables de `phil/access-links` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.2.3-alpha - 2026-12-18
+
+### Modifié
+
+- Accepte `phil/url` 0.3, la version mineure qu'ouvre sa branche principale, ainsi que 0.2.
 
 ## 0.2.2-alpha - 2026-12-16
 
