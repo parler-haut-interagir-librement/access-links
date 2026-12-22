@@ -6,6 +6,13 @@ All notable changes to `phil/access-links` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.2.4-alpha - 2026-12-22
+
+### Fixed
+
+- A moment with a fraction of a second is rounded up to the next second around a change of time, when the clock runs in
+  a timezone that has one: it was an hour off.
+
 ## 0.2.3-alpha - 2026-12-18
 
 ### Changed
